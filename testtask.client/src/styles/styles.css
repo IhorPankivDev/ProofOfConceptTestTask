@@ -1,0 +1,26 @@
+.container {
+  padding: 16px;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 8px 24px;
+}
+
+.alert {
+  background: #fff3cd;
+  border: 1px solid #ffeeba;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
